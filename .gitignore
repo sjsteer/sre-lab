@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate*
+.local/
+node_modules/
+.env
