@@ -1,0 +1,6 @@
+# The local venv is built for macOS with host paths baked in; the image builds its own.
+.venv/
+__pycache__/
+*.pyc
+Dockerfile
+.dockerignore

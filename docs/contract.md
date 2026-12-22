@@ -36,8 +36,9 @@ Not in the OpenAPI spec. Excluded from SLIs.
 
 ## Ports
 
-| Port | Purpose | Exposed via Service? |
-| ---- | ------- | -------------------- |
+| Port | Purpose                                 | Exposed via Service? |
+| ---- | --------------------------------------- | -------------------- |
+| 8000 | Entry point for the FastAPI Job Service | Yes                  |
 
 ## Metrics
 
