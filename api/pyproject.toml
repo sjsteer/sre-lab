@@ -1,0 +1,10 @@
+[project]
+name = "API"
+version = "0.1.0"
+description = "API Application for SRE lab"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.168.4",
+    "uvicorn[standard]>=0.58.0",
+]
